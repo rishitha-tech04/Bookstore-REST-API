@@ -22,7 +22,6 @@ A Bookstore Application developed using Flask and React. It allows users to add,
 - Store book details in an SQLite database
 
 ## Backend API Endpoints
-
 | Method | Endpoint | Description |
 |---|---|---|
 | GET | /books | View all books |
@@ -32,7 +31,6 @@ A Bookstore Application developed using Flask and React. It allows users to add,
 | DELETE | /books/id | Delete a book |
 
 ## How to Run the Project
-
 ### Backend
 1. Open the Backend folder.
 2. Activate the Python virtual environment.
